@@ -69,5 +69,3 @@ This application is ready to be deployed to Vercel.
     *   `DATABASE_URL`: The connection string for your PostgreSQL database.
 
 4.  **Deploy!**
-
-Vercel will automatically detect the `vercel.json` file and deploy the application.
