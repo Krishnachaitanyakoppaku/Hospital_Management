@@ -61,7 +61,7 @@ This application is ready to be deployed to Vercel.
 
 1.  **Push your code to a Git repository (e.g., GitHub).**
 
-2.  **Import your project on Vercel.**
+2.  **Import your project on Vercel. **
 
 3.  **Configure the environment variables on Vercel:**
 
